@@ -1,3 +1,11 @@
-# Claude Code で動画をつくるスキル置き場
+# music-video-ch-skills — 移転のお知らせ
 
-YouTube「Claude Code 動画研究所」で紹介したスキルのページ。ページは自動で作られます。
+[English](#english)
+
+YouTube「AI音楽・映像スキル研究所」のスキルのページは、2026-12-18 に https://entame-skill.jp/music-video/ へ移りました(株式会社ZenLab の 3 チャンネルのスキルのページを 1 つのサイトにまとめたため)。
+
+このリポジトリは、前の URL(https://claudecode-douga.pages.dev)を同じパスの新しい URL へ 301 で転送するための `_redirects` だけを置いています。公開済みの動画の説明にある前の URL も、そのまま新しいページに届きます。中身は公開リポジトリ [ZenLabInc/entame-skill](https://github.com/ZenLabInc/entame-skill) にあります。
+
+## English
+
+The skill pages moved to https://entame-skill.jp/music-video/ on 2026-12-18. This repository only holds `_redirects`, which forwards every path on https://claudecode-douga.pages.dev to the same path under the new URL (301). The pages now live in [ZenLabInc/entame-skill](https://github.com/ZenLabInc/entame-skill).
